@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Adax – Premium Indian footwear crafted with passion. Explore our new arrivals, running shoes, and traditional fusion collection." />
+  <meta name="keywords" content="Adax, Indian shoes, premium footwear, running shoes, traditional fusion, buy shoes India" />
+  <title>Adax – Step Into the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#" class="nav__logo" aria-label="Adax Home">
+        <span class="logo-text">ADAX</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#hero" class="nav__link" role="menuitem">Home</a></li>
+        <li role="none"><a href="#new-arrivals" class="nav__link" role="menuitem">New Arrivals</a></li>
+        <li role="none"><a href="#fusion" class="nav__link" role="menuitem">Traditional Fusion</a></li>
+        <li role="none"><a href="#about" class="nav__link" role="menuitem">About</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <div class="search-wrapper" id="searchWrapper">
+          <button class="icon-btn" id="searchToggle" aria-label="Toggle search" aria-expanded="false">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </button>
+          <div class="search-bar" id="searchBar" role="search">
+            <input type="search" id="searchInput" placeholder="Search shoes…" aria-label="Search shoes" />
+            <button class="search-close" id="searchClose" aria-label="Close search">✕</button>
+          </div>
+        </div>
+
+        <a href="#" class="icon-btn cart-btn" id="cartBtn" aria-label="Shopping cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-badge" id="cartBadge" aria-live="polite">0</span>
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__split container">
+      <div class="hero__content" data-animate="fade-left">
+        <span class="hero__tag">New Season 2026</span>
+        <h1 class="hero__heading">Step Into<br/><em class="copper-text">the Future</em></h1>
+        <p class="hero__sub">Crafted for those who refuse to stand still. Where Indian heritage meets modern velocity.</p>
+        <div class="hero__cta-group">
+          <a href="#new-arrivals" class="btn btn--primary" id="heroShopBtn">Shop Collection</a>
+          <a href="#fusion" class="btn btn--ghost">Our Story</a>
+        </div>
+        <div class="hero__stats">
+          <div class="stat"><span class="stat__num">50K+</span><span class="stat__label">Happy Feet</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">120+</span><span class="stat__label">Designs</span></div>
+          <div class="stat__divider"></div>
+          <div class="stat"><span class="stat__num">4.9★</span><span class="stat__label">Rated</span></div>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-animate="fade-right">
+        <div class="hero__glow"></div>
+        <img src="assets/hero_shoe.png" alt="Adax premium running shoe with copper accents" class="hero__shoe-img" id="heroShoeImg" />
+        <div class="hero__badge">
+          <span class="badge-label">NEW</span>
+          <span class="badge-name">Velocity X1</span>
+        </div>
+        <div class="hero__scroll-hint">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MARQUEE BAND ===== -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Premium Craftsmanship</span><span class="copper-dot">◆</span>
+      <span>Made in India</span><span class="copper-dot">◆</span>
+      <span>Free Shipping Above ₹999</span><span class="copper-dot">◆</span>
+      <span>100-Day Returns</span><span class="copper-dot">◆</span>
+      <span>Premium Craftsmanship</span><span class="copper-dot">◆</span>
+      <span>Made in India</span><span class="copper-dot">◆</span>
+      <span>Free Shipping Above ₹999</span><span class="copper-dot">◆</span>
+      <span>100-Day Returns</span><span class="copper-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ===== NEW ARRIVALS SECTION ===== -->
+  <section class="section" id="new-arrivals">
+    <div class="container">
+      <div class="section__header">
+        <div>
+          <span class="section__tag">Just Dropped</span>
+          <h2 class="section__title">New Arrivals</h2>
+        </div>
+        <a href="#" class="view-all-link">View All →</a>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRAND FEATURE STRIP ===== -->
+  <section class="features-strip" aria-label="Brand features">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <div class="feature-icon">🇮🇳</div>
+        <h3 class="feature-title">Made in India</h3>
+        <p class="feature-desc">Sourced and crafted locally by skilled artisans across Gujarat and Maharashtra.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">♻️</div>
+        <h3 class="feature-title">Sustainably Made</h3>
+        <p class="feature-desc">Eco-leather and recycled soles — because the Earth deserves better too.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🚚</div>
+        <h3 class="feature-title">Pan-India Delivery</h3>
+        <p class="feature-desc">Express delivery across 28 states. Doorstep in 2–4 business days.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">🔒</div>
+        <h3 class="feature-title">Secure Checkout</h3>
+        <p class="feature-desc">UPI, Cards, EMI — your payments are always safe with us.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRADITIONAL FUSION SECTION ===== -->
+  <section class="section fusion-section" id="fusion">
+    <div class="container">
+      <div class="section__header">
+        <div>
+          <span class="section__tag">Cultural Heritage</span>
+          <h2 class="section__title">Traditional Fusion</h2>
+        </div>
+      </div>
+      <p class="fusion-intro">Rooted in the ancient craft of Indian shoemaking — Kolhapuri, Mojari, Juttis — reimagined for the modern wanderer. Each pair tells a story stitched into every thread.</p>
+
+      <div class="fusion-grid" id="fusionGrid">
+        <!-- Fusion cards injected by JS -->
+      </div>
+
+      <div class="fusion-cta">
+        <a href="#" class="btn btn--primary" id="fusionExploreBtn">Explore Heritage Collection</a>
+        <a href="https://wa.me/919999999999?text=Hi%2C%20I%20am%20interested%20in%20Adax%20Traditional%20Fusion%20shoes!" 
+           class="btn btn--whatsapp" id="whatsappBtn" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 0C5.374 0 .004 5.37.004 12c0 2.117.554 4.1 1.522 5.82L0 24l6.335-1.652A11.954 11.954 0 0 0 12.004 24C18.63 24 24 18.63 24 12S18.63 0 12.004 0zm0 21.818a9.818 9.818 0 0 1-5.007-1.372l-.36-.214-3.727.977.995-3.635-.235-.373a9.818 9.818 0 1 1 8.334 4.617z"/></svg>
+          Chat on WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CART SIDEBAR ===== -->
+  <aside class="cart-sidebar" id="cartSidebar" aria-label="Shopping cart" role="dialog" aria-modal="true">
+    <div class="cart-sidebar__header">
+      <h2 class="cart-sidebar__title">Your Cart</h2>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="cart-empty__icon">👟</div>
+        <p>Your cart is empty.</p>
+        <a href="#new-arrivals" class="btn btn--primary" id="cartShopBtn">Start Shopping</a>
+      </div>
+    </div>
+    <div class="cart-sidebar__footer" id="cartFooter" style="display:none;">
+      <div class="cart-subtotal">
+        <span>Subtotal (excl. GST)</span>
+        <span id="cartSubtotal">₹0</span>
+      </div>
+      <div class="cart-gst">
+        <span>GST (12%)</span>
+        <span id="cartGst">₹0</span>
+      </div>
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn--primary full-width" id="checkoutBtn">Proceed to Checkout</button>
+      <a href="https://wa.me/919999999999" class="btn btn--whatsapp full-width" target="_blank" rel="noopener noreferrer" id="whatsappOrderBtn">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.004 0C5.374 0 .004 5.37.004 12c0 2.117.554 4.1 1.522 5.82L0 24l6.335-1.652A11.954 11.954 0 0 0 12.004 24C18.63 24 24 18.63 24 12S18.63 0 12.004 0zm0 21.818a9.818 9.818 0 0 1-5.007-1.372l-.36-.214-3.727.977.995-3.635-.235-.373a9.818 9.818 0 1 1 8.334 4.617z"/></svg>
+        Order via WhatsApp
+      </a>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- ===== TOAST NOTIFICATION ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="about">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo-text footer-logo">ADAX</span><span class="logo-dot"></span>
+        <p class="footer__tagline">Crafted in India. Worn by the World.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter/X">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__col-title">Shop</h3>
+        <ul class="footer__links">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Running Shoes</a></li>
+          <li><a href="#">Traditional Fusion</a></li>
+          <li><a href="#">Women's Collection</a></li>
+          <li><a href="#">Men's Collection</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__col-title">Help</h3>
+        <ul class="footer__links">
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns & Exchanges</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="https://wa.me/919999999999" target="_blank">WhatsApp Support</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h3 class="footer__col-title">Stay Updated</h3>
+        <p class="footer__newsletter-desc">Get exclusive drops, offers & stories — no spam, ever.</p>
+        <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter signup">
+          <input type="email" id="newsletterEmail" placeholder="your@email.com" aria-label="Email address" required />
+          <button type="submit" class="btn btn--primary btn--sm" id="newsletterSubmit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer__bottom container">
+      <p>© 2026 Adax Footwear Pvt. Ltd. All rights reserved. | GST: 27AABCA1234A1Z5</p>
+      <div class="payment-icons" aria-label="Accepted payment methods">
+        <span class="payment-icon">UPI</span>
+        <span class="payment-icon">VISA</span>
+        <span class="payment-icon">MC</span>
+        <span class="payment-icon">EMI</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
